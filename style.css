@@ -2196,6 +2196,18 @@ a.contact-item:focus-visible {
         color: var(--gold);
     }
 
+    a.contact-item[href^="mailto"] .contact-icon,
+    a.contact-item[href^="tel"] .contact-icon,
+    a.contact-item[href^="mailto"]:hover .contact-icon,
+    a.contact-item[href^="tel"]:hover .contact-icon,
+    a.contact-item[href^="mailto"]:focus-visible .contact-icon,
+    a.contact-item[href^="tel"]:focus-visible .contact-icon,
+    a.contact-item[href^="mailto"]:active .contact-icon,
+    a.contact-item[href^="tel"]:active .contact-icon {
+        color: var(--gold);
+        -webkit-text-fill-color: var(--gold);
+    }
+
     .about-overview,
     .director-overview {
         grid-template-columns: 1fr;

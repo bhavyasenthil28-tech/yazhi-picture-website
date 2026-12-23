@@ -2041,14 +2041,29 @@ a.contact-item:focus-visible {
     border: 1px solid var(--gold);
     border-radius: 50%;
     color: var(--gold);
+    -webkit-text-fill-color: var(--gold);
+}
+
+.social-button:hover,
+.social-button:focus-visible,
+.social-button:active {
+    border-color: var(--gold);
+    color: var(--gold);
+    -webkit-text-fill-color: var(--gold);
 }
 
 .social-button svg {
     width: 21px;
     height: 21px;
     fill: none;
-    stroke: currentColor;
+    stroke: var(--gold);
     stroke-width: 1.8;
+}
+
+.social-button:hover svg,
+.social-button:focus-visible svg,
+.social-button:active svg {
+    stroke: var(--gold);
 }
 
 .contact-form {

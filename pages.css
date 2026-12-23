@@ -11,7 +11,12 @@
     --hairline: rgba(212, 160, 69, .24);
     margin: 0;
     overflow-x: hidden;
-    background: var(--black);
+    background-color: var(--black);
+    background-image: url("assets/site-background.jpeg");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
     color: var(--ivory);
     font-family: "DM Sans", "Helvetica Neue", sans-serif;
     font-size: 15px;
@@ -865,7 +870,7 @@
 .content-page .contact-card {
     display: grid;
     min-height: 94px;
-    grid-template-columns: 48px 105px minmax(0, 1fr) 24px;
+    grid-template-columns: 48px minmax(0, 1fr);
     align-items: center;
     gap: 14px;
     border-bottom: 1px solid var(--hairline);
@@ -887,23 +892,10 @@
     font-size: 20px;
 }
 
-.content-page .contact-label {
-    color: var(--muted);
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-}
-
 .content-page .contact-value {
     overflow-wrap: anywhere;
     color: var(--gold-light);
     font-family: "Playfair Display", Georgia, serif;
-    font-size: 18px;
-}
-
-.content-page .contact-arrow {
-    color: var(--gold);
     font-size: 18px;
 }
 
@@ -1442,30 +1434,20 @@
 
     .content-page .contact-card {
         min-height: 90px;
-        grid-template-columns: 40px minmax(0, 1fr) 20px;
+        grid-template-columns: 40px minmax(0, 1fr);
         gap: 9px 12px;
         padding-block: 13px;
     }
 
     .content-page .contact-icon {
-        grid-row: span 2;
         width: 36px;
         height: 36px;
         font-size: 17px;
     }
 
-    .content-page .contact-label {
-        align-self: end;
-    }
-
     .content-page .contact-value {
         grid-column: 2;
         font-size: 16px;
-    }
-
-    .content-page .contact-arrow {
-        grid-column: 3;
-        grid-row: 1 / span 2;
     }
 
     .content-page .portfolio-heading {

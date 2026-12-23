@@ -2026,6 +2026,89 @@ a.contact-item:focus-visible {
     cursor: default;
 }
 
+.contact-social {
+    display: flex;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.social-button {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    place-items: center;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--gold);
+}
+
+.social-button svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+.contact-form {
+    padding-top: 8px;
+}
+
+.contact-form h3 {
+    margin: 0 0 14px;
+    color: var(--gold-light);
+    font-family: var(--serif);
+    font-size: 24px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 10px 0 6px;
+    color: var(--ivory);
+    font-size: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+    color: var(--ivory);
+    font: inherit;
+    font-size: 13px;
+}
+
+.contact-form input {
+    height: 42px;
+    padding: 0 12px;
+}
+
+.contact-form textarea {
+    min-height: 96px;
+    padding: 10px 12px;
+    resize: vertical;
+}
+
+.contact-submit {
+    width: auto;
+    min-width: 112px;
+    min-height: 42px;
+    margin-top: 12px;
+}
+
+.form-status {
+    min-height: 18px;
+    margin: 8px 0 0;
+    color: var(--gold-light);
+    font-size: 12px;
+}
+
+.form-status.form-error {
+    color: var(--red);
+}
+
 @supports (animation-timeline: view()) {
     .value-card,
     .capability-card,
@@ -2091,6 +2174,11 @@ a.contact-item:focus-visible {
         flex-wrap: wrap;
         justify-content: flex-start;
         column-gap: 17px;
+    }
+
+    .contact-item .contact-icon {
+        border-color: var(--gold);
+        color: var(--gold);
     }
 
     .about-overview,

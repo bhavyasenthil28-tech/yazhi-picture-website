@@ -812,6 +812,14 @@ a.contact-item:focus-visible {
     font-size: 20px;
 }
 
+.contact-label {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+}
+
 .footer-base {
     display: flex;
     min-height: 91px;
@@ -2030,6 +2038,19 @@ a.contact-item:focus-visible {
     display: flex;
     gap: 12px;
     margin: 18px 0;
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.social-label {
+    color: var(--gold);
+    font-size: 10px;
+    line-height: 1.2;
 }
 
 .social-button {
